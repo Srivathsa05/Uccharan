@@ -234,6 +234,78 @@
   background-color: #059669;
 }
 
+/* Transcription result */
+.transcription-result {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  width: 100%;
+}
+
+.transcription-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.25rem;
+  text-align: center;
+}
+
+.transcription-header p {
+  margin: 0;
+  font-weight: 600;
+  color: #1f2937;
+}
+
+.transcription-meta {
+  font-size: 0.75rem;
+  color: #9ca3af;
+}
+
+.transcription-text {
+  background: #f9fafb;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 1rem;
+  width: 100%;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #1f2937;
+}
+
+.transcription-segments {
+  width: 100%;
+}
+
+.transcription-segments h4 {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #6b7280;
+  margin-bottom: 0.5rem;
+}
+
+.segment {
+  display: flex;
+  gap: 0.75rem;
+  padding: 0.5rem 0;
+  border-bottom: 1px solid #f3f4f6;
+  font-size: 0.875rem;
+}
+
+.segment:last-child {
+  border-bottom: none;
+}
+
+.segment-time {
+  color: #9ca3af;
+  white-space: nowrap;
+  min-width: 100px;
+}
+
+.segment-text {
+  color: #374151;
+}
+
 @media (max-width: 640px) {
   .recording-card {
     padding: 1.5rem;

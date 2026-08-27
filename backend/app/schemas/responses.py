@@ -1,5 +1,5 @@
 from pydantic import BaseModel
-from typing import Optional
+from typing import List, Optional
 from datetime import datetime
 
 
@@ -33,3 +33,19 @@ class RecordingMetadata(BaseModel):
 
 class ErrorResponse(BaseModel):
     detail: str
+
+
+class TranscriptSegment(BaseModel):
+    id: int
+    start: float
+    end: float
+    text: str
+
+
+class TranscriptionResponse(BaseModel):
+    recording_id: str
+    text: str
+    language: str
+    segments: List[TranscriptSegment]
+    model: str
+    device: str

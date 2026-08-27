@@ -1,4 +1,4 @@
-import { Recording, RecordingMetadata, HealthResponse, RootResponse } from '../types';
+import { Recording, RecordingMetadata, HealthResponse, RootResponse, TranscriptionResponse } from '../types';
 
 const API_BASE_URL = import.meta.env.VITE_API_BASE_URL || 'http://127.0.0.1:8000';
 
@@ -36,5 +36,11 @@ export async function getRecording(id: string): Promise<RecordingMetadata> {
 export async function deleteRecording(id: string): Promise<{ status: string }> {
   return fetchJson<{ status: string }>(`${API_BASE_URL}/api/recordings/${id}`, {
     method: 'DELETE',
+  });
+}
+
+export async function transcribeRecording(id: string): Promise<TranscriptionResponse> {
+  return fetchJson<TranscriptionResponse>(`${API_BASE_URL}/api/transcribe/${id}`, {
+    method: 'POST',
   });
 }

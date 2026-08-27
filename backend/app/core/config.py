@@ -33,5 +33,8 @@ class Settings(BaseSettings):
         "audio/flac",
     ]
 
+    # Whisper settings
+    WHISPER_MODEL: str = "base"
+
 
 settings = Settings()

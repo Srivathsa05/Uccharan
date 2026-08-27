@@ -32,4 +32,22 @@ export type RecordingState =
   | 'recorded'
   | 'uploading'
   | 'uploaded'
+  | 'transcribing'
+  | 'transcribed'
   | 'error';
+
+export interface TranscriptSegment {
+  id: number;
+  start: number;
+  end: number;
+  text: string;
+}
+
+export interface TranscriptionResponse {
+  recording_id: string;
+  text: string;
+  language: string;
+  segments: TranscriptSegment[];
+  model: string;
+  device: string;
+}
