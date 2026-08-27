@@ -1,0 +1,60 @@
+.practice-page {
+  padding: 2rem 1.5rem;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.practice-header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.practice-header h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #1f2937;
+  margin-bottom: 0.5rem;
+}
+
+.practice-header p {
+  color: #6b7280;
+  font-size: 1.125rem;
+}
+
+.practice-tips {
+  margin-top: 3rem;
+  padding: 1.5rem;
+  background: #f9fafb;
+  border-radius: 8px;
+}
+
+.practice-tips h3 {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #1f2937;
+  margin-bottom: 1rem;
+}
+
+.practice-tips ul {
+  margin: 0;
+  padding-left: 1.5rem;
+}
+
+.practice-tips li {
+  color: #6b7280;
+  line-height: 1.8;
+}
+
+@media (max-width: 640px) {
+  .practice-page {
+    padding: 1.5rem 1rem;
+  }
+  
+  .practice-header h1 {
+    font-size: 1.5rem;
+  }
+  
+  .practice-header p {
+    font-size: 1rem;
+  }
+}
